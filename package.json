@@ -1,0 +1,21 @@
+{
+  "name": "session-enforcer",
+  "version": "1.0.0",
+  "description": "Auto-detects code editors and shouts at you when you go over your session limit",
+  "type": "module",
+  "scripts": {
+    "start": "bun index.ts",
+    "build": "bun build index.ts --outdir dist --target node",
+    "run:built": "bun dist/index.js",
+    "dev": "bun --watch index.ts"
+  },
+  "dependencies": {
+    "kokoro-js": "^1.2.1",
+    "onnxruntime-node": "^1.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
